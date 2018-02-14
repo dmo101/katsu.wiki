@@ -21,8 +21,10 @@ ID: id int pk/autoIncreament
 E-Mail： email string  unique()  
 暗証番号: password string  
 暗証番号を探す: rememberToken()  
-タイムスタンプ： timestamps()  
+作成時間:created_at timestamp  
+更新時間:updated_at timestamp
 
+ 
  
 
  
